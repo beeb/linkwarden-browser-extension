@@ -54,7 +54,7 @@ export const TagInput: FC<TagInputProps> = ({ value, onChange, tags }) => {
         </PopoverTrigger>
         <div className="min-w-full inset-x-0">
           <PopoverContent className="min-w-full p-0 overflow-y-auto max-h-[200px]">
-            <Command className="flex-grow min-w-full">
+            <Command className="flex-grow min-w-full" shouldFilter={false}>
               <CommandInput
                 className="min-w-[280px]"
                 placeholder="Search tag or add tag (Enter)"
